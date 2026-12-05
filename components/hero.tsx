@@ -1,3 +1,4 @@
+
 import { ArrowRight, MapPin, Send } from 'lucide-react'
 import { GitHubIcon, LinkedInIcon } from '@/components/brand-icons'
 import { LinkButton } from '@/components/link-button'
@@ -88,17 +89,6 @@ export function Hero() {
         <div className="animate-rise" style={{ animationDelay: '250ms' }}>
           <ProfilePortrait />
         </div>
-      </div>
-
-      <div className="relative mx-auto mt-24 max-w-6xl border-t border-border pt-8">
-        <p className="mb-5 font-mono text-xs uppercase tracking-widest text-muted-foreground">Contributed to work for</p>
-        <ul className="flex flex-wrap items-center gap-x-10 gap-y-4">
-          {profile.workedWith.map((org) => (
-            <li key={org} className="text-xl font-semibold tracking-tight text-foreground/45 transition-colors hover:text-foreground">
-              {org}
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   )

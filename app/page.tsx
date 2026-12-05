@@ -21,10 +21,10 @@ export default function Page() {
       <main id="main">
         <Hero />
         <About />
-        <Skills />
-        <Projects />
         <Education />
         <Experience />
+        <Projects />
+        <Skills />
         <Contact />
       </main>
       <SiteFooter />

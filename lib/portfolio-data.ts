@@ -19,9 +19,7 @@ export const profile = {
   email: 'zohanoman408@gmail.com',
   phone: '+92 310 5783703',
   linkedin: 'https://www.linkedin.com/in/zoha-noman-300537243',
-  /** Editable placeholder: add your GitHub URL, e.g. 'https://github.com/your-username' */
   github: null as string | null,
-  /** Path to your photo in /public. Set to null to show the initials placeholder instead. */
   profileImage: '/images/zoha-noman.png' as string | null,
   workedWith: ['UNICEF', 'Education Cannot Wait', 'AWF Pvt Ltd', 'Institute of Rural Management', 'PIPS'],
 }
@@ -274,7 +272,10 @@ export const projects: Project[] = [
     period: 'Project',
     location: 'Pakistan',
     summary: 'Budget analysis of WASH spending at national and provincial levels.',
-    contributions: ['Assisted in data entry and analysis for the budget analysis report', 'Accurately entered and maintained project data'],
+    contributions: [
+      'Assisted in data entry and analysis for the budget analysis report',
+      'Accurately entered and maintained project data',
+    ],
     tags: ['Budget analysis', 'Data entry', 'Excel'],
     links: [],
   },
@@ -327,22 +328,21 @@ export const education = [
 export const upcomingEducation: { degree: string; institution: string; period: string; program: string | null } | null =
   null
 
-export type Experience = {
-  organization: string
-  orgUrl?: string
-  location: string
-  roles: { title: string; period: string }[]
-  highlights: string[]
-  /** Optional photos or certificates shown under this entry. Images live in /public/images. */
-  gallery?: GalleryImage[]
-}
-
 export type GalleryImage = {
   src: string
   alt: string
   caption: string
   width: number
   height: number
+}
+
+export type Experience = {
+  organization: string
+  orgUrl?: string
+  location: string
+  roles: { title: string; period: string }[]
+  highlights: string[]
+  gallery?: GalleryImage[]
 }
 
 export const experience: Experience[] = [
@@ -471,10 +471,44 @@ export const leadership: Experience[] = [
   },
 ]
 
-export const certifications = [
-  { title: 'Best Member for Living Diversity', issuer: 'AIESEC in Pakistan', date: 'Aug 2023' },
-  { title: 'Oxford Dialogue Completion', issuer: 'Pakistan Youth Parliament', date: 'Aug 2022' },
-  { title: 'Public Health Policy and Management', issuer: 'ASHM', date: 'Aug 2022' },
+export type Certification = {
+  title: string
+  issuer: string
+  date: string
+  description?: string
+  certificateId?: string
+  signatory?: string
+  note?: string
+  image?: string
+}
+
+export const certifications: Certification[] = [
+  {
+    title: 'Prevention of Sexual Exploitation and Abuse (PSEA)',
+    issuer: 'UNICEF · AGORA',
+    date: '3 July 2026',
+    description:
+      "Certificate of completion for successfully completing UNICEF's training on the prevention of sexual exploitation and abuse.",
+    certificateId: 'ALMe80mFkO',
+    signatory: 'Hannan Sulieman, Deputy Executive Director – Management, UNICEF',
+    note: 'This certificate is issued by UNICEF through the AGORA platform. It may not be recognized by other institutions, including third-party vendors or universities from which course content may be offered.',
+    image: '/images/awf-experience.png',
+  },
+  {
+    title: 'Best Member for Living Diversity',
+    issuer: 'AIESEC in Pakistan',
+    date: 'Aug 2023',
+  },
+  {
+    title: 'Oxford Dialogue Completion',
+    issuer: 'Pakistan Youth Parliament',
+    date: 'Aug 2022',
+  },
+  {
+    title: 'Public Health Policy and Management',
+    issuer: 'ASHM',
+    date: 'Aug 2022',
+  },
   {
     title: 'International Conference on Substance Abuse, Prevention & Treatment (SAPTC 2022) — Organiser',
     issuer: 'National University of Medical Sciences',
@@ -482,7 +516,13 @@ export const certifications = [
   },
 ]
 
-export const publications: { title: string; venue: string; year: string; authors: string; href: string | null }[] = [
+export const publications: {
+  title: string
+  venue: string
+  year: string
+  authors: string
+  href: string | null
+}[] = [
   {
     title: 'Unmasking the Hidden Habit: Tackling Tobacco Use Among University Students',
     venue: 'The Agriculture Economist',
@@ -517,9 +557,9 @@ export const achievements = [
 
 export const navLinks = [
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
   { label: 'Education', href: '#education' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ]

@@ -1,11 +1,10 @@
-import { GraduationCap, Languages, Target } from 'lucide-react'
+
+import { Languages, Target } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
-import { about, education } from '@/lib/portfolio-data'
+import { about } from '@/lib/portfolio-data'
 
 export function About() {
-  const degree = education[0]
-
   return (
     <section id="about" aria-labelledby="about-title" className="scroll-mt-24 px-4 py-24 md:py-32">
       <div className="mx-auto flex max-w-6xl flex-col gap-14">
@@ -28,24 +27,13 @@ export function About() {
           <div className="flex flex-col gap-6">
             <Reveal delay={100} className="glass flex flex-col gap-3 rounded-3xl p-7">
               <h3 className="flex items-center gap-2 text-sm font-medium text-foreground">
-                <GraduationCap className="size-4 text-primary" aria-hidden="true" />
-                Education
-              </h3>
-              <p className="leading-relaxed text-foreground">{degree.degree}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                {degree.institution} · {degree.period}
-              </p>
-            </Reveal>
-
-            <Reveal delay={200} className="glass flex flex-col gap-3 rounded-3xl p-7">
-              <h3 className="flex items-center gap-2 text-sm font-medium text-foreground">
                 <Target className="size-4 text-primary" aria-hidden="true" />
                 Career goal
               </h3>
               <p className="text-sm leading-relaxed text-muted-foreground text-pretty">{about.careerGoal}</p>
             </Reveal>
 
-            <Reveal delay={300} className="glass flex flex-col gap-3 rounded-3xl p-7">
+            <Reveal delay={200} className="glass flex flex-col gap-3 rounded-3xl p-7">
               <h3 className="flex items-center gap-2 text-sm font-medium text-foreground">
                 <Languages className="size-4 text-primary" aria-hidden="true" />
                 Languages
